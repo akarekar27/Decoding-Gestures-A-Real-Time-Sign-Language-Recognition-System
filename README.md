@@ -1,31 +1,27 @@
 # 🤟 Decoding Gestures
 
-AI-Powered Sign Language Recognition using React, Vite, and MediaPipe Hands.
+Powered Sign Language Recognition using React, Vite, and MediaPipe Hands.
 
 ## Features
 
 - ✌️ Victory sign detection
 - 👍 Thumbs up detection
-- 👎 Thumbs down detection
 - 👌 OK sign detection
 - ✊ Fist detection
 - 🤚 Open palm detection
 - ☝️ Pointing up detection
+- ✅ Yes detection
+- 🤟 I Love You detection
+- 🖖 Three Fingers detection
+- 👋 Hello detection
+- 🤙 Call Me detection
+- ⚠️ Unkown Gesture detection
 - Real-time hand landmark tracking
 - Beautiful gradient UI with Tailwind CSS
 - Smooth camera integration with no flickering
 - Confidence meter display
 - Multi-hand detection support
 
-## Supported Gestures
-
-1. **Victory Sign (✌️)**: Index and middle fingers extended, others closed
-2. **Thumbs Up (👍)**: Thumb extended upward, all fingers closed
-3. **Thumbs Down (👎)**: Thumb extended downward, all fingers closed
-4. **OK Sign (👌)**: Thumb and index finger forming a circle, others extended
-5. **Fist (✊)**: All fingers closed
-6. **Open Palm (🤚)**: All fingers extended
-7. **Pointing Up (☝️)**: Only index finger extended, others closed
 
 ## Tech Stack
 
