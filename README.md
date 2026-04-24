@@ -1,6 +1,6 @@
 # 🤟 Decoding Gestures
 
-Powered Sign Language Recognition using React, Vite, and MediaPipe Hands.
+Real Time Sign Language Recognition using React, Vite, and MediaPipe Hands.
 
 ## Features
 
